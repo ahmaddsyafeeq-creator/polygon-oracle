@@ -1,20 +1,25 @@
 {
   "name": "polygon-oracle",
   "version": "1.0.0",
-  "description": "",
+  "description": "Social Media Oracle on Polygon",
   "main": "index.js",
   "scripts": {
-    "test": "echo \"Error: no test specified\" && exit 1"
+    "start": "node scripts/updateEngagement.js",
+    "deploy": "npx hardhat run scripts/deploy.js --network polygon",
+    "dev": "npx hardhat node",
+    "verify": "npx hardhat verify --network polygon"
   },
   "keywords": [],
   "author": "",
   "license": "ISC",
   "devDependencies": {
     "@nomicfoundation/hardhat-toolbox": "^6.1.0",
+    "dotenv": "^17.2.1",
     "hardhat": "^2.26.1"
   },
   "dependencies": {
-    "dotenv": "^17.2.1",
-    "ethers": "^6.15.0"
+    "axios": "^1.11.0",
+    "ethers": "^6.15.0",
+    "node-cron": "^4.2.1"
   }
 }
